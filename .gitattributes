@@ -1,0 +1,3 @@
+# Plugin catalog hashes cover exact file bytes; keep these manifests stable across OSes.
+/src/plugin-catalog.json text eol=lf
+/src/plugins/*.json text eol=lf
