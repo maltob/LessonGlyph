@@ -1,0 +1,37 @@
+{
+  "schema": "avelith.ui.design-tokens.v1",
+  "colors": {
+    "canvas": "#f5f4ef",
+    "surface": "#fffefa",
+    "ink": "#252922",
+    "muted": "#657069",
+    "line": "#d9ddd5",
+    "accent": "#ab4933",
+    "accentDeep": "#853520",
+    "accentSoft": "#f7e9e1",
+    "success": "#255f49",
+    "warning": "#8d471f",
+    "focus": "#086da0"
+  },
+  "radius": {
+    "small": "6px",
+    "medium": "10px",
+    "large": "15px"
+  },
+  "spacingBase": 4,
+  "fontFamilies": {
+    "ui": "system-ui, Segoe UI, Arial, sans-serif",
+    "editorial": "Georgia, Iowan Old Style, serif"
+  },
+  "breakpoints": [
+    390,
+    600,
+    768,
+    840,
+    1024,
+    1180,
+    1280,
+    1512
+  ],
+  "readingWidth": 878
+}

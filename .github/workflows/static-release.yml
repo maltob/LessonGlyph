@@ -1,0 +1,67 @@
+name: Static release bundle
+
+on:
+  push:
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-static-build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Check first-party JavaScript syntax
+        shell: pwsh
+        run: |
+          $sourceFiles = Get-ChildItem -LiteralPath src -Recurse -File -Filter *.js | Where-Object { $_.FullName -notmatch '[\\/](vendor)[\\/]' }
+          if (-not $sourceFiles) { throw 'No first-party JavaScript files were found.' }
+          foreach ($sourceFile in $sourceFiles) {
+            Get-Content -Raw -LiteralPath $sourceFile.FullName | node --check --input-type=module
+            if ($LASTEXITCODE -ne 0) { throw "JavaScript syntax check failed: $($sourceFile.FullName)" }
+          }
+
+      - name: Build and validate static bundle
+        shell: pwsh
+        run: ./scripts/build-static-release.ps1 -OutputPath "$env:RUNNER_TEMP/lessonglyph-static.zip" -Force
+
+  package:
+    if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Build static release bundle
+        shell: pwsh
+        run: ./scripts/build-static-release.ps1 -Force
+
+      - name: Upload CI artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lessonglyph-static-${{ github.run_id }}
+          path: |
+            dist/lessonglyph-static.zip
+            dist/lessonglyph-static.zip.sha256
+            dist/lessonglyph-static.cdx.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Attach release bundle
+        if: github.event_name == 'release'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$env:GITHUB_REF_NAME" dist/lessonglyph-static.zip dist/lessonglyph-static.zip.sha256 dist/lessonglyph-static.cdx.json --clobber

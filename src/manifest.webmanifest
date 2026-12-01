@@ -1,0 +1,16 @@
+{
+  "id": "./?screen=paper",
+  "name": "LessonGlyph — Learning Studio",
+  "short_name": "LessonGlyph",
+  "description": "Create and review learning experiences, stored on this device.",
+  "start_url": "./?screen=home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#fffefa",
+  "icons": [
+    { "src": "lessonglyph-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "lessonglyph-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "lessonglyph.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

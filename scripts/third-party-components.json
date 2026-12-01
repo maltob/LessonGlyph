@@ -1,0 +1,614 @@
+{
+  "schema": "lessonglyph.third-party-components.v1",
+  "components": [
+    {
+      "name": "axe-core",
+      "version": "4.14.0",
+      "type": "library",
+      "purl": "pkg:npm/axe-core@4.14.0",
+      "licenseId": "MPL-2.0",
+      "sourceUrl": "https://github.com/dequelabs/axe-core",
+      "bundledPaths": [
+        "vendor/axe-core/axe.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/axe-core/NOTICE.md",
+        "vendor/axe-core/LICENSE",
+        "vendor/axe-core/LICENSE-3RD-PARTY.txt"
+      ]
+    },
+    {
+      "name": "pdfjs-dist",
+      "version": "6.2.108",
+      "type": "library",
+      "purl": "pkg:npm/pdfjs-dist@6.2.108",
+      "licenseId": "Apache-2.0",
+      "sourceUrl": "https://github.com/mozilla/pdf.js",
+      "bundledPaths": [
+        "vendor/pdfjs"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/NOTICE.txt",
+        "vendor/pdfjs/LICENSE"
+      ]
+    },
+    {
+      "name": "prosemirror-model",
+      "version": "1.25.13",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-model@1.25.13",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-state",
+      "version": "1.4.4",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-state@1.4.4",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-view",
+      "version": "1.42.9",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-view@1.42.9",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-transform",
+      "version": "1.12.5",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-transform@1.12.5",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-commands",
+      "version": "1.7.2",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-commands@1.7.2",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-keymap",
+      "version": "1.2.3",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-keymap@1.2.3",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-history",
+      "version": "1.5.1",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-history@1.5.1",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-schema-basic",
+      "version": "1.2.5",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-schema-basic@1.2.5",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-schema-list",
+      "version": "1.6.0",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-schema-list@1.6.0",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "prosemirror-tables",
+      "version": "1.8.5",
+      "type": "library",
+      "purl": "pkg:npm/prosemirror-tables@1.8.5",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "orderedmap",
+      "version": "2.1.1",
+      "type": "library",
+      "purl": "pkg:npm/orderedmap@2.1.1",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "rope-sequence",
+      "version": "1.3.4",
+      "type": "library",
+      "purl": "pkg:npm/rope-sequence@1.3.4",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "type": "library",
+      "purl": "pkg:npm/w3c-keyname@2.2.8",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/prosemirror-editor.js"
+      ],
+      "licenseEvidence": [
+        "vendor/prosemirror/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "tesseract.js",
+      "version": "7.0.0",
+      "type": "library",
+      "purl": "pkg:npm/tesseract.js@7.0.0",
+      "licenseId": "Apache-2.0",
+      "sourceUrl": "https://github.com/naptha/tesseract.js",
+      "bundledPaths": [
+        "vendor/tesseract/tesseract.min.js",
+        "vendor/tesseract/worker.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/THIRD_PARTY_NOTICES.txt",
+        "vendor/tesseract/TESSERACT-LICENSE.md"
+      ]
+    },
+    {
+      "name": "tesseract.js-core",
+      "version": "6.1.2",
+      "type": "library",
+      "purl": "pkg:npm/tesseract.js-core@6.1.2",
+      "licenseId": "Apache-2.0",
+      "bundledPaths": [
+        "vendor/tesseract/tesseract-core.js",
+        "vendor/tesseract/tesseract-core.wasm"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/THIRD_PARTY_NOTICES.txt",
+        "vendor/tesseract/TESSERACT-LICENSE.md"
+      ]
+    },
+    {
+      "name": "@tesseract.js-data/eng",
+      "version": "1.0.0",
+      "type": "data",
+      "purl": "pkg:npm/%40tesseract.js-data/eng@1.0.0",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/tesseract/lang/eng.traineddata.gz"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/THIRD_PARTY_NOTICES.txt"
+      ]
+    },
+    {
+      "name": "buffer",
+      "type": "library",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/tesseract/worker.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/worker.min.js.LICENSE.txt"
+      ]
+    },
+    {
+      "name": "ieee754",
+      "type": "library",
+      "licenseId": "BSD-3-Clause",
+      "bundledPaths": [
+        "vendor/tesseract/worker.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/worker.min.js.LICENSE.txt"
+      ]
+    },
+    {
+      "name": "regenerator-runtime",
+      "type": "library",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/tesseract/worker.min.js",
+        "vendor/tesseract/tesseract.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/worker.min.js.LICENSE.txt",
+        "vendor/tesseract/tesseract.min.js.LICENSE.txt"
+      ]
+    },
+    {
+      "name": "zlib.js",
+      "type": "library",
+      "licenseId": "MIT",
+      "bundledPaths": [
+        "vendor/tesseract/worker.min.js"
+      ],
+      "licenseEvidence": [
+        "vendor/tesseract/worker.min.js.LICENSE.txt"
+      ]
+    },
+    {
+      "name": "PDFium JBIG2 decoder",
+      "type": "library",
+      "licenseId": "BSD-3-Clause",
+      "sourceUrl": "https://pdfium.googlesource.com/pdfium/",
+      "bundledPaths": [
+        "vendor/pdfjs/wasm/jbig2.wasm"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/wasm/LICENSE_JBIG2",
+        "vendor/pdfjs/wasm/LICENSE_PDFJS_JBIG2"
+      ]
+    },
+    {
+      "name": "OpenJPEG",
+      "type": "library",
+      "licenseId": "BSD-2-Clause",
+      "sourceUrl": "https://github.com/uclouvain/openjpeg",
+      "bundledPaths": [
+        "vendor/pdfjs/wasm/openjpeg.wasm"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/wasm/LICENSE_OPENJPEG",
+        "vendor/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG"
+      ]
+    },
+    {
+      "name": "qcms",
+      "type": "library",
+      "licenseExpression": "MIT AND BSD-3-Clause",
+      "sourceUrl": "https://github.com/mozilla/qcms",
+      "bundledPaths": [
+        "vendor/pdfjs/wasm/qcms_bg.wasm"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/wasm/LICENSE_QCMS",
+        "vendor/pdfjs/wasm/LICENSE_PDFJS_QCMS"
+      ]
+    },
+    {
+      "name": "Adobe CMap resources",
+      "type": "data",
+      "licenseId": "BSD-3-Clause",
+      "bundledPaths": [
+        "vendor/pdfjs/cmaps"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/cmaps/LICENSE"
+      ]
+    },
+    {
+      "name": "Liberation fonts",
+      "type": "data",
+      "licenseId": "OFL-1.1",
+      "bundledPaths": [
+        "vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+        "vendor/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+        "vendor/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+        "vendor/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/standard_fonts/LICENSE_LIBERATION"
+      ]
+    },
+    {
+      "name": "Foxit standard fonts",
+      "type": "data",
+      "licenseId": "BSD-3-Clause",
+      "bundledPaths": [
+        "vendor/pdfjs/standard_fonts/FoxitDingbats.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitFixed.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitFixedBold.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitSerif.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitSerifBold.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
+        "vendor/pdfjs/standard_fonts/FoxitSymbol.pfb"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/standard_fonts/LICENSE_FOXIT"
+      ]
+    },
+    {
+      "name": "Bundled ICC profiles",
+      "type": "data",
+      "licenseId": "CC0-1.0",
+      "bundledPaths": [
+        "vendor/pdfjs/iccs"
+      ],
+      "licenseEvidence": [
+        "vendor/pdfjs/iccs/LICENSE"
+      ]
+    },
+    {
+      "name": "Hunspell English (United States) dictionary",
+      "version": "2020.12.07",
+      "type": "data",
+      "purl": "pkg:generic/hunspell-en-us@2020.12.07",
+      "licenseName": "Composite upstream permissions and attribution notices",
+      "bundledPaths": [
+        "dictionaries/en_US.dic",
+        "dictionaries/en_US.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-en-US.txt",
+        "dictionaries/NOTICE.md"
+      ]
+    },
+    {
+      "name": "Hunspell English (United Kingdom) dictionary",
+      "type": "data",
+      "purl": "pkg:generic/hunspell-en-gb",
+      "licenseExpression": "LGPL-2.1-or-later OR LGPL-3.0-or-later",
+      "bundledPaths": [
+        "dictionaries/en_GB.dic",
+        "dictionaries/en_GB.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-en-GB.txt",
+        "dictionaries/NOTICE.md",
+        "dictionaries/LICENSE-LGPL-2.1.txt",
+        "dictionaries/LICENSE-LGPL-3.0.txt"
+      ]
+    },
+    {
+      "name": "Hunspell English (Canada) dictionary",
+      "version": "2026.02.25",
+      "type": "data",
+      "purl": "pkg:generic/hunspell-en-ca@2026.02.25",
+      "licenseName": "SCOWL word-list permission and Ispell BSD affix terms",
+      "sourceUrl": "https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25",
+      "bundledPaths": [
+        "dictionaries/en_CA.dic",
+        "dictionaries/en_CA.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-en-CA.txt",
+        "dictionaries/NOTICE.md"
+      ]
+    },
+    {
+      "name": "Hunspell English (Australia) dictionary",
+      "version": "2026.02.25",
+      "type": "data",
+      "purl": "pkg:generic/hunspell-en-au@2026.02.25",
+      "licenseName": "SCOWL permission, Benjamin Titze permission, and Ispell BSD affix terms",
+      "sourceUrl": "https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25",
+      "bundledPaths": [
+        "dictionaries/en_AU.dic",
+        "dictionaries/en_AU.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-en-AU.txt",
+        "dictionaries/NOTICE.md"
+      ]
+    },
+    {
+      "name": "Grammalecte French (France) Hunspell dictionary",
+      "version": "7.7",
+      "type": "data",
+      "purl": "pkg:generic/grammalecte-dictionary-fr@7.7",
+      "licenseId": "MPL-2.0",
+      "sourceUrl": "https://grammalecte.net/",
+      "bundledPaths": [
+        "dictionaries/fr.dic",
+        "dictionaries/fr.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-fr-FR.txt",
+        "dictionaries/NOTICE.md",
+        "dictionaries/LICENSE-MPL-2.0.txt"
+      ]
+    },
+    {
+      "name": "LibreOffice Spanish (Spain) Hunspell dictionary",
+      "version": "26.8.1.1",
+      "type": "data",
+      "purl": "pkg:generic/libreoffice-dictionary-es-es@26.8.1.1",
+      "licenseId": "LGPL-3.0-or-later",
+      "sourceUrl": "https://github.com/LibreOffice/dictionaries",
+      "bundledPaths": [
+        "dictionaries/es_ES.dic",
+        "dictionaries/es_ES.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-es-ES.txt",
+        "dictionaries/NOTICE.md",
+        "dictionaries/LICENSE-es-ES.md",
+        "dictionaries/LICENSE-LGPL-3.0.txt"
+      ]
+    },
+    {
+      "name": "LibreOffice Spanish (Argentina) Hunspell dictionary",
+      "version": "source snapshot 2026-11-09",
+      "type": "data",
+      "purl": "pkg:generic/libreoffice-dictionary-es-ar",
+      "licenseId": "LGPL-3.0-or-later",
+      "sourceUrl": "https://github.com/LibreOffice/dictionaries/blob/master/es/es_AR.dic",
+      "bundledPaths": [
+        "dictionaries/es_AR.dic",
+        "dictionaries/es_AR.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-es-AR.txt",
+        "dictionaries/NOTICE.md",
+        "dictionaries/LICENSE-es-ES.md",
+        "dictionaries/LICENSE-LGPL-3.0.txt"
+      ]
+    },
+    {
+      "name": "LibreOffice Spanish (Mexico) Hunspell dictionary",
+      "version": "26.8.1.1",
+      "type": "data",
+      "purl": "pkg:generic/libreoffice-dictionary-es-mx@26.8.1.1",
+      "licenseId": "LGPL-3.0-or-later",
+      "sourceUrl": "https://github.com/LibreOffice/dictionaries",
+      "bundledPaths": [
+        "dictionaries/es_MX.dic",
+        "dictionaries/es_MX.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-es-ES.txt",
+        "dictionaries/NOTICE.md",
+        "dictionaries/LICENSE-es-ES.md",
+        "dictionaries/LICENSE-LGPL-3.0.txt"
+      ]
+    },
+    {
+      "name": "OpenTaal Dutch Hunspell dictionary",
+      "version": "2.20.23",
+      "type": "data",
+      "purl": "pkg:generic/opentaal-hunspell-nl@2.20.23",
+      "licenseName": "BSD-3-Clause OR CC BY 3.0",
+      "sourceUrl": "https://github.com/OpenTaal/opentaal-hunspell/tree/ad0351b7c1a862f05d88131046a054f1cc84944a",
+      "bundledPaths": [
+        "dictionaries/nl.dic",
+        "dictionaries/nl.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/LICENSE.txt",
+        "dictionaries/README-opentaal-nl.md",
+        "dictionaries/datetimeversion.txt"
+      ]
+    },
+    {
+      "name": "Wooorm Persian Hunspell dictionary",
+      "version": "2.0.0",
+      "type": "data",
+      "purl": "pkg:npm/dictionary-fa@2.0.0",
+      "licenseId": "Apache-2.0",
+      "sourceUrl": "https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/fa",
+      "bundledPaths": [
+        "dictionaries/fa.dic",
+        "dictionaries/fa.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/LICENSE-fa.txt",
+        "dictionaries/README-fa.md",
+        "dictionaries/README-fa-notes.md",
+        "dictionaries/package-fa.json"
+      ]
+    },
+    {
+      "name": "University of Minho Portuguese (Portugal) Hunspell dictionary",
+      "version": "2.0.0",
+      "type": "data",
+      "purl": "pkg:npm/dictionary-pt-pt@2.0.0",
+      "licenseId": "LGPL-2.1-only",
+      "sourceUrl": "https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/pt-PT",
+      "bundledPaths": [
+        "dictionaries/pt_PT.dic",
+        "dictionaries/pt_PT.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/LICENSE-pt-PT.txt",
+        "dictionaries/LICENSE-LGPL-2.1.txt",
+        "dictionaries/README-pt-PT.md",
+        "dictionaries/README-pt-PT-notes.md",
+        "dictionaries/package-pt-PT.json"
+      ]
+    },
+    {
+      "name": "German (Germany) igerman98 Hunspell dictionary",
+      "version": "3.0.0",
+      "type": "data",
+      "purl": "pkg:npm/dictionary-de@3.0.0",
+      "licenseId": "GPL-3.0-only",
+      "sourceUrl": "https://www.npmjs.com/package/dictionary-de/v/3.0.0",
+      "bundledPaths": [
+        "dictionaries/de_DE.dic",
+        "dictionaries/de_DE.aff"
+      ],
+      "licenseEvidence": [
+        "dictionaries/LICENSE-de-DE.txt",
+        "dictionaries/LICENSE-GPL-3.0.txt",
+        "dictionaries/README-de-DE.md",
+        "dictionaries/README-de-DE-upstream.md",
+        "dictionaries/package-de-DE.json"
+      ]
+    },
+    {
+      "name": "LibreOffice Italian (Italy) Hunspell dictionary",
+      "version": "5.1.1",
+      "type": "data",
+      "purl": "pkg:generic/libreoffice-dictionary-it-it@5.1.1",
+      "licenseId": "GPL-3.0-only",
+      "sourceUrl": "https://github.com/LibreOffice/dictionaries/tree/c0865a85eb67dc377f2cf8e8fe2c4fa9e53f0dcb/it_IT",
+      "bundledPaths": [
+        "dictionaries/it_IT.dic",
+        "dictionaries/it_IT.aff",
+        "dictionaries/README-it-IT.txt"
+      ],
+      "licenseEvidence": [
+        "dictionaries/README-it-IT.txt",
+        "dictionaries/LICENSE-GPL-3.0.txt"
+      ]
+    }
+  ]
+}

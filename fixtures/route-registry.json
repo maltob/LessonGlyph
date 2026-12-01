@@ -1,0 +1,136 @@
+{
+  "schema": "avelith.ui.route-registry.v1",
+  "base": "index.html?screen=",
+  "screens": [
+    {
+      "id": "home",
+      "name": "Project home",
+      "referenceScreenshot": "screens/home.png"
+    },
+    {
+      "id": "projects",
+      "name": "All projects",
+      "referenceScreenshot": "screens/home.png"
+    },
+    {
+      "id": "create",
+      "name": "New course",
+      "referenceScreenshot": "screens/create.png"
+    },
+    {
+      "id": "board",
+      "name": "Storyboard",
+      "referenceScreenshot": "screens/board.png"
+    },
+    {
+      "id": "paper",
+      "name": "Paper editor",
+      "referenceScreenshot": "screens/paper.png"
+    },
+    {
+      "id": "text",
+      "name": "Inline text editing",
+      "referenceScreenshot": "screens/text.png"
+    },
+    {
+      "id": "blocks",
+      "name": "Block picker",
+      "referenceScreenshot": "screens/blocks.png"
+    },
+    {
+      "id": "media",
+      "name": "Media details",
+      "referenceScreenshot": "screens/media.png"
+    },
+    {
+      "id": "quiz",
+      "name": "Question editing",
+      "referenceScreenshot": "screens/quiz.png"
+    },
+    {
+      "id": "video",
+      "name": "Interactive video",
+      "referenceScreenshot": "screens/video.png"
+    },
+    {
+      "id": "studio",
+      "name": "Studio scene editor",
+      "referenceScreenshot": "screens/studio.png"
+    },
+    {
+      "id": "flow",
+      "name": "Studio logic graph",
+      "referenceScreenshot": "screens/flow.png"
+    },
+    {
+      "id": "variables",
+      "name": "Variables",
+      "referenceScreenshot": "screens/variables.png"
+    },
+    {
+      "id": "preview",
+      "name": "Learner preview",
+      "referenceScreenshot": "screens/preview.png"
+    },
+    {
+      "id": "review",
+      "name": "Quality review",
+      "referenceScreenshot": "screens/review.png"
+    },
+    {
+      "id": "spelling",
+      "name": "Spelling checks",
+      "referenceScreenshot": "screens/spelling.png"
+    },
+    {
+      "id": "accessibility",
+      "name": "WCAG 2.2 review",
+      "referenceScreenshot": "screens/accessibility.png"
+    },
+    {
+      "id": "publish",
+      "name": "Publish workflow",
+      "referenceScreenshot": "screens/publish.png"
+    },
+    {
+      "id": "import",
+      "name": "Document import",
+      "referenceScreenshot": "screens/import.png"
+    },
+    {
+      "id": "assets",
+      "name": "Media library",
+      "referenceScreenshot": "screens/assets.png"
+    },
+    {
+      "id": "bank",
+      "name": "Question bank",
+      "referenceScreenshot": "screens/bank.png"
+    },
+    {
+      "id": "themes",
+      "name": "Themes and branding",
+      "referenceScreenshot": "screens/themes.png"
+    },
+    {
+      "id": "plugins",
+      "name": "Approved plugins",
+      "referenceScreenshot": "screens/plugins.png"
+    },
+    {
+      "id": "settings",
+      "name": "Settings / localization",
+      "referenceScreenshot": "screens/settings.png"
+    },
+    {
+      "id": "collab",
+      "name": "Comments and collaboration",
+      "referenceScreenshot": "screens/collab.png"
+    },
+    {
+      "id": "elements",
+      "name": "Design component catalog",
+      "referenceScreenshot": "screens/elements.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "avelith.plugin-package.v1",
+  "id": "avelith.timeline-interaction",
+  "name": "Timeline interaction",
+  "version": "1.0.2",
+  "minimumRuntimeSchema": 1,
+  "renderer": "timeline",
+  "capabilities": [
+    "activity:timeline"
+  ],
+  "outputs": [
+    "html5",
+    "scorm12",
+    "scorm2004",
+    "xapi103",
+    "xapi20",
+    "cmi5"
+  ],
+  "accessibility": [
+    "keyboard-operable",
+    "responsive-layout"
+  ]
+}

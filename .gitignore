@@ -1,0 +1,18 @@
+# Generated release packages and build metadata
+/dist/
+/screens/
+
+# Local browser automation profiles and scratch data
+/.tmp-*/
+/*-cdp/
+/*-qa-profile/
+/paper-desktop-qa-profile/
+/studio-mobile-current-profile/
+
+# Local command output
+*.log
+
+# Local QA scratch harnesses not run by GitHub Actions
+/.cmi5-runtime-check.js
+/.cmi5-runtime-check-formatted.js
+/qa_smoke.py

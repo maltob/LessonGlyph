@@ -1,0 +1,23 @@
+{
+  "schema": "avelith.plugin-package.v1",
+  "id": "avelith.accessible-hotspot",
+  "name": "Accessible hotspot activity",
+  "version": "1.2.1",
+  "minimumRuntimeSchema": 1,
+  "renderer": "hotspot",
+  "capabilities": [
+    "activity:hotspot"
+  ],
+  "outputs": [
+    "html5",
+    "scorm12",
+    "scorm2004",
+    "xapi103",
+    "xapi20",
+    "cmi5"
+  ],
+  "accessibility": [
+    "keyboard-alternative",
+    "text-equivalent-list"
+  ]
+}

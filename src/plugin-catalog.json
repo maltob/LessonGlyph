@@ -1,0 +1,32 @@
+{
+  "schema": "avelith.plugin-catalog.v1",
+  "version": "1",
+  "runtimeSchema": 1,
+  "packages": [
+    {
+      "id": "avelith.accessible-hotspot",
+      "name": "Accessible hotspot activity",
+      "version": "1.2.1",
+      "status": "approved",
+      "packageUrl": "./plugins/accessible-hotspot.json",
+      "sha256": "fc197aa260c5cebc82b86ce8c2fadb782a99a80ebb1d809b11c5518d316e531a",
+      "description": "Verified declarative package using the built-in hotspot renderer in HTML5, SCORM, hosted xAPI, and cmi5 outputs."
+    },
+    {
+      "id": "avelith.timeline-interaction",
+      "name": "Timeline interaction",
+      "version": "1.0.2",
+      "status": "approved",
+      "packageUrl": "./plugins/timeline-interaction.json",
+      "sha256": "1585be2be6f62522141003eabbf06dac45c2245e90a300a9cf7bc4ce97f0112e",
+      "description": "Verified declarative package using the built-in timeline renderer in HTML5, SCORM, hosted xAPI, and cmi5 outputs."
+    },
+    {
+      "id": "avelith.untrusted-custom-script",
+      "name": "Untrusted custom script",
+      "version": "unknown",
+      "status": "blocked",
+      "reason": "Executable JavaScript is not permitted in an activity package."
+    }
+  ]
+}

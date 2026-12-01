@@ -1,0 +1,15 @@
+{
+  "schema": "avelith.institutional-terms.v1",
+  "name": "LessonGlyph starter course vocabulary",
+  "version": "2026-11-07.1",
+  "termsByLocale": {
+    "en-US": [
+      "LessonGlyph",
+      "device",
+      "display",
+      "input",
+      "review",
+      "wrap-up"
+    ]
+  }
+}

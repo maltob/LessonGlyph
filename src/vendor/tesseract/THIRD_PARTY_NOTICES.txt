@@ -1,0 +1,13 @@
+Avelith optional offline PDF OCR assets
+
+Tesseract.js 7.0.0 browser runtime and worker: Apache-2.0.
+tesseract.js-core 6.1.2 WebAssembly core (generic, non-SIMD): Apache-2.0.
+@tesseract.js-data/eng 1.0.0 English traineddata (4.0.0_best_int): MIT.
+Bundled regenerator-runtime, buffer, ieee754 and zlib.js notices are in
+worker.min.js.LICENSE.txt and tesseract.min.js.LICENSE.txt.
+
+OCR assets are served from this directory and requested only when the user
+chooses Recognize scanned pages. The service worker caches the bounded
+same-origin worker, core, WebAssembly, and English model files after that first
+request for later offline use. The English model and processing code remain
+local. OCR output is an unverified draft and must be compared to the source.

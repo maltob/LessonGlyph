@@ -1,0 +1,6 @@
+PDF.js 6.2.108
+Source: https://github.com/mozilla/pdf.js/releases/tag/v6.2.108
+License: Apache-2.0 (see LICENSE)
+Bundled only for local, offline PDF text extraction. The bundled cmaps, ICC profile,
+standard fonts, and wasm decoders are from the same upstream release; any included
+third-party license notices are retained alongside their assets.
