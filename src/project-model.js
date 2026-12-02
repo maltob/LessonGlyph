@@ -66,8 +66,9 @@
       { id: uid(), type: 'sort', title: 'Put the troubleshooting steps in order', content: 'Practice the safe sequence for tracing a classroom display issue.', points:0, maxAttempts:2, items:[{id:uid(),text:'Check the laptop source'},{id:uid(),text:'Verify the input switcher'},{id:uid(),text:'Check the projector display'}], correctFeedback:'That follows the signal path from source to display.', incorrectFeedback:'Start at the source and follow the signal path.', category:'Troubleshooting sequence', objectiveTags:['trace-signal-path'], difficulty:'medium', version:1 },
       { id: uid(), type: 'matching', title: 'Match devices to their roles', content: 'Connect each classroom device to its role in the signal path.', points:10, maxAttempts:2, pairs:[{id:uid(),left:'Laptop',right:'Source'},{id:uid(),left:'Input switcher',right:'Routes the signal'},{id:uid(),left:'Projector',right:'Display'}], correctFeedback:'Each device is matched to its role.', incorrectFeedback:'Review the signal path and try the matches again.', category:'Signal path', objectiveTags:['identify-signal-source'], difficulty:'easy', version:1 }
     ];
-    lessons[3].blocks = [{ id: uid(), type: 'scenario', title: 'A blank screen', content: 'A learner arrives to find the projector showing no image. What would they check first?', interaction:createStarterScenario('A blank screen','A learner arrives to find the projector showing no image. What would they check first?') }];
-    lessons[4].blocks = [{ id: uid(), type: 'callout', title: 'Remember', content: 'Start with the source. Trace the signal path. Verify each change before proceeding.' }];
+    lessons[3].title = 'Practice an oil change';
+    lessons[3].blocks = [{ id: uid(), type: 'scenario', title: 'Preparing for an oil change', content: 'A car is due for an oil change. Before beginning, choose the safest way to prepare.', interaction:createStarterScenario('Preparing for an oil change','A car is due for an oil change. Before beginning, choose the safest way to prepare.') }];
+    lessons[4].blocks = [{ id: uid(), type: 'callout', title: 'Remember', content: 'Check the vehicle owner’s manual for service requirements, use proper support if lifting the car, and recycle used oil through an approved collection point.' }];
     return { schema: SCHEMA, spellingDictionary:{terms:[],ignoredWords:[]}, objectives:[{id:uid(),label:'Trace the signal path',description:'Follow a signal from its source through routing equipment to the display.',tags:['trace-signal-path']},{id:uid(),label:'Identify the signal source',description:'Recognize which device originates the video signal.',tags:['identify-signal-source']}], questionBank: [], assessmentPolicy: { type: 'formative', passingPercent: 70, randomizeQuestions: false, partialCredit: false, answerReview: 'after-completion', poolCategory: '', poolSize: 0, poolSource: 'lesson', poolLessonId: lessons[2]?.id||lessons[0]?.id||'' }, id: 'local-default-course', title, locale: 'en-US', theme: 'warm', appearance:{font:'editorial',density:'comfortable',reduceMotion:true}, modules:[module], lessons, assets: {}, metadata: { createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(), courseIdentifier:'urn:uuid:local-default-course', importSources:[] } };
   }
   function createBlankProject(title = 'Untitled course') {
@@ -88,27 +89,27 @@
     ], edges:[{id:uid(),from:start,to:decision,label:'Continue'},{id:uid(),from:source,to:end,label:'Continue'},{id:uid(),from:projector,to:end,label:'Continue'}] };
   }
   function createStarterScenario(title, content) {
-    const graph=createScenario(title,content,'signal-path');
+    const graph=createScenario(title,content);
     const start=graph.nodes.find(node=>node.type==='start'),decision=graph.nodes.find(node=>node.type==='decision'),outcome=graph.nodes.find(node=>node.type==='end');
     if(!start||!decision||!outcome)return graph;
-    const incorrect={...outcome,id:uid(),flowLabel:'Incorrect answer',title:'Give feedback',content:'Start at the laptop, then trace the signal through the switcher to the projector.',choices:[]};
+    const safety={...outcome,id:uid(),type:'scene',flowLabel:'Safety feedback',title:'Pause and review',content:'Never work beneath a vehicle supported only by a jack. If access requires lifting, use the vehicle maker’s specified lift points and properly rated supports, or have a qualified technician do the work.',choices:[]};
     graph.variables=[
-      {id:uid(),name:'attemptCount',type:'number',initialValue:0,scope:'interaction'},
-      {id:uid(),name:'hasCheckedSource',type:'boolean',initialValue:false,scope:'interaction'},
+      {id:uid(),name:'unsafeChoices',type:'number',initialValue:0,scope:'interaction'},
+      {id:uid(),name:'safeSetupConfirmed',type:'boolean',initialValue:false,scope:'interaction'},
       {id:uid(),name:'score',type:'number',initialValue:0,scope:'interaction'}
     ];
-    outcome.flowLabel='Correct answer';
-    outcome.title='Show success';
-    outcome.content='Correct. Start at the source and follow the signal path toward the projector.';
-    decision.title='Check the signal';
-    decision.content='What would you check first?';
+    outcome.flowLabel='Safe preparation';
+    outcome.title='Ready to begin';
+    outcome.content='Good preparation. Follow the vehicle owner’s manual for the specified oil and filter, service procedure, and disposal guidance. Keep the car on a stable, level surface; if it must be raised, never rely on a jack alone.';
+    decision.title='Choose a safe setup';
+    decision.content='What should you do before draining the oil?';
     decision.choices=[
-      {id:uid(),text:'The projector',nextNodeId:incorrect.id,feedback:'The projector is downstream. Start at the laptop and follow the signal path.',scoreDelta:0,actions:[{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='attemptCount').id,value:1}]},
-      {id:uid(),text:'The input switcher',nextNodeId:incorrect.id,feedback:'Check the laptop source first, then follow the signal through the switcher.',scoreDelta:0,actions:[{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='attemptCount').id,value:1}]},
-      {id:uid(),text:'The laptop (source)',nextNodeId:outcome.id,feedback:'Correct. Start at the source and follow the signal path.',scoreDelta:1,actions:[{type:'setVariable',variableId:graph.variables.find(variable=>variable.name==='hasCheckedSource').id,value:true},{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='score').id,value:1}]}
+      {id:uid(),text:'Park on level ground, switch off the engine, check the owner’s manual for the correct oil and filter, and prepare a drain pan.',nextNodeId:outcome.id,feedback:'Correct. Confirm vehicle-specific requirements before starting.',scoreDelta:1,actions:[{type:'setVariable',variableId:graph.variables.find(variable=>variable.name==='safeSetupConfirmed').id,value:true},{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='score').id,value:1}]},
+      {id:uid(),text:'Use whatever oil is available and choose a filter that looks similar.',nextNodeId:safety.id,feedback:'Oil and filter requirements vary by vehicle. Check the owner’s manual or service information first.',scoreDelta:0,actions:[{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='unsafeChoices').id,value:1}]},
+      {id:uid(),text:'Raise the car with a jack and crawl underneath without adding supports.',nextNodeId:safety.id,feedback:'Never work beneath a vehicle supported only by a jack.',scoreDelta:0,actions:[{type:'incrementVariable',variableId:graph.variables.find(variable=>variable.name==='unsafeChoices').id,value:1}]}
     ];
-    graph.nodes=[start,decision,outcome,incorrect];
-    graph.edges=[{id:uid(),from:start.id,to:decision.id,label:'Continue'}];
+    graph.nodes=[start,decision,outcome,safety];
+    graph.edges=[{id:uid(),from:start.id,to:decision.id,label:'Continue'},{id:uid(),from:safety.id,to:decision.id,label:'Review and choose again'}];
     return graph;
   }
   function migrateStarterScenarioSemantics(project) {
@@ -123,7 +124,22 @@
   }
   function normalizeCurrent(project) {
     if (!project || typeof project !== 'object' || !Array.isArray(project.lessons)) return project;
-    const copy = JSON.parse(JSON.stringify(project)), answerIds = new Set();
+    const copy = JSON.parse(JSON.stringify(project));
+    if(copy.id==='local-default-course'){
+      const lesson=copy.lessons.find(item=>item?.blocks?.some(block=>block?.type==='scenario'&&block.title==='A blank screen'&&block.content==='A learner arrives to find the projector showing no image. What would they check first?'));
+      const block=lesson?.blocks.find(item=>item?.type==='scenario'&&item.title==='A blank screen'&&item.content==='A learner arrives to find the projector showing no image. What would they check first?');
+      const decision=block?.interaction?.nodes?.find(node=>node.type==='decision');
+      const legacyChoices=['The projector','The input switcher','The laptop (source)'];
+      if(block&&decision&&legacyChoices.every(text=>decision.choices?.some(choice=>choice.text===text))){
+        lesson.title='Practice an oil change';
+        block.title='Preparing for an oil change';
+        block.content='A car is due for an oil change. Before beginning, choose the safest way to prepare.';
+        block.interaction=createStarterScenario(block.title,block.content);
+        const reminder=copy.lessons.find(item=>item?.blocks?.some(part=>part?.type==='callout'&&part.title==='Remember'))?.blocks.find(part=>part?.type==='callout'&&part.title==='Remember');
+        if(reminder?.content==='Start with the source. Trace the signal path. Verify each change before proceeding.')reminder.content='Check the vehicle owner’s manual for service requirements, use proper support if lifting the car, and recycle used oil through an approved collection point.';
+      }
+    }
+    const answerIds = new Set();
     for(const [id,asset]of Object.entries(project.assets||{}))if(asset?.mediaBlob instanceof Blob&&copy.assets?.[id])copy.assets[id].mediaBlob=asset.mediaBlob;
     const moduleIds=new Set();if(!Array.isArray(copy.modules))copy.modules=[];copy.modules=copy.modules.filter(module=>{if(!module||typeof module.id!=='string'||!module.id||moduleIds.has(module.id)||typeof module.title!=='string'||!module.title.trim())return false;moduleIds.add(module.id);return true}).map(module=>{module.title=module.title.trim().slice(0,500);return module});if(!copy.modules.length){const module={id:uid(),title:'Module 1'};copy.modules.push(module);moduleIds.add(module.id)}if(copy.id==='local-default-course'&&copy.modules.length===1&&copy.modules[0].title==='Module 1')copy.modules[0].title='Core concepts';for(const lesson of copy.lessons){if(!lesson||typeof lesson!=='object')continue;if(!moduleIds.has(lesson.moduleId))lesson.moduleId=copy.modules[0].id}const moduleOrder=new Map(copy.modules.map((module,index)=>[module.id,index]));copy.lessons.sort((a,b)=>(moduleOrder.get(a?.moduleId)??Number.MAX_SAFE_INTEGER)-(moduleOrder.get(b?.moduleId)??Number.MAX_SAFE_INTEGER));
     if (!copy.assets) copy.assets = {};if(!copy.metadata||typeof copy.metadata!=='object'||Array.isArray(copy.metadata))copy.metadata={createdAt:new Date().toISOString(),updatedAt:new Date().toISOString()};if(!Array.isArray(copy.metadata.importSources))copy.metadata.importSources=[];if(typeof copy.metadata.publicationVersion!=='string'||!copy.metadata.publicationVersion.trim())copy.metadata.publicationVersion='1.0.0';else copy.metadata.publicationVersion=copy.metadata.publicationVersion.trim().slice(0,50);if(typeof copy.metadata.courseIdentifier!=='string'||!copy.metadata.courseIdentifier.trim())copy.metadata.courseIdentifier='urn:uuid:'+copy.id;
