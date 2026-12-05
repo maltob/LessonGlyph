@@ -1,16 +1,16 @@
-const CACHE = 'lessonglyph-shell-v1034';
+const CACHE = 'lessonglyph-shell-v1036';
 const MAX_CATALOG_BYTES = 1024 * 1024;
 const MAX_PLUGIN_BYTES = 256 * 1024;
 const MAX_PLUGIN_TOTAL_BYTES = 2 * 1024 * 1024;
 const SHELL = [
-  './', './index.html', './LICENSE', './register-sw.js?v=574', './styles.css?v=677', './project-model.js?v=659', './scenario-rules.js?v=9', './vendor/prosemirror-editor.js?v=1', './vendor/prosemirror/THIRD_PARTY_NOTICES.txt',
+  './', './index.html', './LICENSE', './register-sw.js?v=574', './styles.css?v=677', './demo-media.js?v=1', './project-model.js?v=660', './scenario-rules.js?v=9', './vendor/prosemirror-editor.js?v=1', './vendor/prosemirror/THIRD_PARTY_NOTICES.txt',
   './asset-store.js?v=576', './local-store.js?v=578', './archive.js?v=635', './zip.js?v=579', './import-worker.js?v=8',
   './pdf-import-worker.js', './vendor/axe-core/axe.min.js',
   './vendor/tesseract/tesseract.min.js?v=1', './vendor/tesseract/tesseract.min.js.LICENSE.txt',
   './vendor/tesseract/worker.min.js.LICENSE.txt', './vendor/tesseract/THIRD_PARTY_NOTICES.txt', './vendor/tesseract/TESSERACT-LICENSE.md', './vendor/tesseract/CORE-LICENSE',
   './vendor/axe-core/LICENSE', './vendor/axe-core/LICENSE-3RD-PARTY.txt',
   './vendor/axe-core/NOTICE.md', './vendor/pdfjs/pdf.js',
-  './vendor/pdfjs/pdf.worker.js', './pdfjs-assets.json', './app.js?v=990',
+  './vendor/pdfjs/pdf.worker.js', './pdfjs-assets.json', './app.js?v=991',
   './plugin-manager.js?v=576', './svg-import.js?v=575', './spelling-worker.js?v=683', './dictionaries/en_US.dic',
   './dictionaries/en_US.aff', './dictionaries/en_GB.dic',
   './dictionaries/en_GB.aff', './dictionaries/en_CA.dic', './dictionaries/en_CA.aff', './dictionaries/README-en-CA.txt', './dictionaries/en_AU.dic', './dictionaries/en_AU.aff', './dictionaries/README-en-AU.txt', './dictionaries/fr.dic', './dictionaries/fr.aff', './dictionaries/README-fr-FR.txt', './dictionaries/es_ES.dic', './dictionaries/es_ES.aff', './dictionaries/es_MX.dic', './dictionaries/es_MX.aff', './dictionaries/es_AR.dic', './dictionaries/es_AR.aff', './dictionaries/README-es-AR.txt', './dictionaries/README-es-ES.txt', './dictionaries/LICENSE-es-ES.md', './dictionaries/LICENSE-MPL-2.0.txt', './dictionaries/README-en-US.txt',
