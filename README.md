@@ -172,9 +172,9 @@ Run the dependency-free document and archive checks with `node --test tests/core
 
 - Studio uses a centered 790 px maximum stage width on desktop; narrow screens continue to use the available width.
 
-- New copies of the Classroom Technology Basics starter use the reference three-scene scenario layout: a signal-path opening, a Check the signal decision, and a shared Outcome. Choice-specific feedback and scoring are retained. Existing edited courses are not rewritten.
+- New copies of the Car Oil Change Basics starter include vehicle-specific service information, safe preparation activities, a branching oil-change scenario, and used-oil handling. Existing edited courses are not rewritten.
 
-- The Start from a template chooser includes a separate Classroom Technology Basics reference course. It receives a fresh project ID, so creating it does not overwrite the built-in sample or another saved project.
+- The Start from a template chooser includes a separate Car Oil Change Basics reference course. It receives a fresh project ID, so creating it does not overwrite the built-in sample or another saved project.
 
 - Publish notes for hosted xAPI 1.0.3/2.0 and cmi5 explain that a host-level CSP must allow the configured LRS and separate token-broker origins in connect-src when those integrations are used.
 
