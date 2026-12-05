@@ -1,9 +1,9 @@
-const CACHE = 'lessonglyph-shell-v1036';
+const CACHE = 'lessonglyph-shell-v1037';
 const MAX_CATALOG_BYTES = 1024 * 1024;
 const MAX_PLUGIN_BYTES = 256 * 1024;
 const MAX_PLUGIN_TOTAL_BYTES = 2 * 1024 * 1024;
 const SHELL = [
-  './', './index.html', './LICENSE', './register-sw.js?v=574', './styles.css?v=677', './demo-media.js?v=1', './project-model.js?v=660', './scenario-rules.js?v=9', './vendor/prosemirror-editor.js?v=1', './vendor/prosemirror/THIRD_PARTY_NOTICES.txt',
+  './', './index.html', './LICENSE', './register-sw.js?v=574', './styles.css?v=677', './demo-media.js?v=2', './project-model.js?v=660', './scenario-rules.js?v=9', './vendor/prosemirror-editor.js?v=1', './vendor/prosemirror/THIRD_PARTY_NOTICES.txt',
   './asset-store.js?v=576', './local-store.js?v=578', './archive.js?v=635', './zip.js?v=579', './import-worker.js?v=8',
   './pdf-import-worker.js', './vendor/axe-core/axe.min.js',
   './vendor/tesseract/tesseract.min.js?v=1', './vendor/tesseract/tesseract.min.js.LICENSE.txt',
